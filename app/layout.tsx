@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   title: site.title,
   description: site.description,
   metadataBase: new URL(site.url),
+  // Placeholder page: keep it out of Google until the site has real content.
+  robots: { index: false, follow: true },
 };
 
 export default function RootLayout({
